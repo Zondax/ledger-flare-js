@@ -42,7 +42,7 @@
     "eslint-plugin-n": "^17.20.0",
     "eslint-plugin-prettier": "^5.5.1",
     "eslint-plugin-promise": "^7.2.1",
-    "eslint-plugin-tsdoc": "^0.4.0",
+    "eslint-plugin-tsdoc": "^0.5.4",
     "eslint-plugin-unused-imports": "^4.1.4",
     "jest": "^30.0.4",
     "jest-serial-runner": "^1.2.2",
