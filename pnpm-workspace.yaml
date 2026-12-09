@@ -1,3 +1,16 @@
+# Patched versions of packages that upstream still pins to a release with a
+# known advisory. They only apply to installs in this repo, not to projects
+# that depend on this package.
+overrides:
+  # jest 30 still asks for glob 10 and 13
+  "glob@>=10.0.0 <14.0.6": ^14.0.6
+  # typescript-eslint 6 pins minimatch 9.0.3; jest and typescript-eslint 8 ask for 9 and 10
+  "minimatch@>=9.0.0 <11.0.8": ^11.0.8
+  # @ledgerhq/device-management-kit pins uuid 11.0.3
+  "uuid@>=11.0.0 <11.1.1": ^11.1.1
+  # ethers 6.14.1 (pinned by the @ledgerhq kits) pins ws 8.17.1
+  "ws@>=8.0.0 <8.23.0": ^8.23.0
+
 allowBuilds:
   "@parcel/watcher": false
   keccak: true
