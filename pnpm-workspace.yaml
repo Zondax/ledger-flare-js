@@ -1,4 +1,5 @@
 allowBuilds:
+  "@parcel/watcher": false
   keccak: true
   secp256k1: true
   unrs-resolver: false
