@@ -14,7 +14,6 @@ overrides:
 allowBuilds:
   "@parcel/watcher": false
   keccak: true
-  secp256k1: true
   unrs-resolver: false
 
 # First-party: pnpm 11+'s default 24h gate would fail CI until the tarball ages.
